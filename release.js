@@ -1,26 +1,26 @@
 const distribution = {
-  "version": "1.52.0",
+  "version": "1.52.1",
   "files": [
     {
       "id": "windows",
-      "name": "DesktopTraveler-1.52.0-Setup.msi",
-      "size": 198475776,
-      "sha256": "fd0ef262f38d61f9d1a791ad235680696777c299085276887ab0273baf337c53",
-      "url": "https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.52.0/DesktopTraveler-1.52.0-Setup.msi"
+      "name": "DesktopTraveler-1.52.1-Setup.msi",
+      "size": 197857280,
+      "sha256": "6313f8fad8d9f00a474d017a6aa7fc3b6f8b536d9b5a8db2abf902ec4f351af3",
+      "url": "https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.52.1/DesktopTraveler-1.52.1-Setup.msi"
     },
     {
       "id": "android",
-      "name": "DesktopTraveler-1.52.0-Android.apk",
-      "size": 231153282,
-      "sha256": "22f30d7f9d167939153841f8a51d04b8c010a6d61649880ce472e87e94371fa3",
-      "url": "https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.52.0/DesktopTraveler-1.52.0-Android.apk"
+      "name": "DesktopTraveler-1.52.1-Android.apk",
+      "size": 230284930,
+      "sha256": "f95d9728e4445beb5a2481a83a61288bb6dc3d8d8646c308eeae189b5cad4fda",
+      "url": "https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.52.1/DesktopTraveler-1.52.1-Android.apk"
     },
     {
       "id": "portable",
-      "name": "DesktopTraveler-1.52.0-Portable.zip",
-      "size": 199006374,
-      "sha256": "d8aa018b4cf4a329f5cb840a1ad116eed8d4cadf97042517866f382d0f22c4ef",
-      "url": "https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.52.0/DesktopTraveler-1.52.0-Portable.zip"
+      "name": "DesktopTraveler-1.52.1-Portable.zip",
+      "size": 198139558,
+      "sha256": "0489fad2b3c3342cb7ea1873ac9f47de7cdbaf1576861d57104d10849c7d0720",
+      "url": "https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.52.1/DesktopTraveler-1.52.1-Portable.zip"
     }
   ]
 };
