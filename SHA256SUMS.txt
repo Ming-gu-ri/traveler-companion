@@ -1,0 +1,3 @@
+5750c7db0848f465d7efc76ccd47705c4bc5695cf664e3350982cfbeea213cc5  DesktopTraveler-1.50.0-Setup.msi
+90ef2046e47fbf00eda932c76ae27401f9a8011dba8b78c16299dfd1393b37ff  DesktopTraveler-1.51.0-Android.apk
+a4a58a2a68557c21c18deb29762b3fbbd674e2060481499d1901f42640055ccb  DesktopTraveler-1.50.0-Portable.zip

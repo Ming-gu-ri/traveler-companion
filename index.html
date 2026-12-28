@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffdf6">
+<title>Traveler Companion — 여행은 계속됩니다</title>
+<meta name="description" content="우리가 일상을 보내는 동안에도 화면 한편에서 작은 여행자는 페달을 밟습니다. Windows와 Android에서 무료로 함께 달려보세요. 진우 님을 기억하는 한 구독자의 자전거 여행 프로젝트입니다.">
+<meta property="og:title" content="Traveler Companion — 여행은 계속됩니다">
+<meta property="og:description" content="바탕화면 한편에서 시작되는 자전거 여행. 진쓰레블 여행 수첩에 담긴 엽서와 하루의 여행기를 만나보세요.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ming-gu-ri.github.io/traveler-companion/media/road-0.png">
+<link rel="icon" type="image/png" href="media/portrait.png">
+<link rel="preload" href="fonts/galmuri.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="mail.css">
+<script defer src="journey.js"></script>
+<script defer src="release.js"></script>
+<script defer src="main.js"></script>
+<script defer src="mail.js"></script>
+<script defer src="visitor.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="download" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></symbol>
+<symbol id="pin" viewBox="0 0 16 20"><path fill="currentColor" fill-rule="evenodd" d="M5 1h6v1h2v2h2v7h-2v2h-1v2h-2v2H9v2H7v-2H6v-2H4v-2H3v-2H1V4h2V2h2zM6 5v1H5v4h1v1h4v-1h1V6h-1V5z"/></symbol>
+<symbol id="spark" viewBox="0 0 16 18"><g shape-rendering="crispEdges"><path fill="currentColor" d="M7 0h2v4h2v2h2v2h3v2h-3v2h-2v2H9v4H7v-4H5v-2H3v-2H0V8h3V6h2V4h2z"/><path fill="#fffbe7" d="M7 5h2v3h2v2H9v3H7v-3H5V8h2z"/></g></symbol>
+<symbol id="sun" viewBox="0 0 22 22"><g shape-rendering="crispEdges">
+<path fill="#f19b14" d="M10 0h2v4h-2zm0 18h2v4h-2zm8-8h4v2h-4zM0 10h4v2H0zm3-7h2v1h1v2H4V5H3zm14 0h2v2h-1v1h-2V4h1zM4 16h2v2H5v1H3v-2h1zm12 0h2v1h1v2h-2v-1h-1zm-8-11h6v1h2v2h1v6h-1v2h-2v1H8v-1H6v-2H5V8h1V6h2z"/>
+<path fill="#ffcf24" d="M8 6h6v1h1v1h1v5h-1v2H8v-1H7v-1H6V8h1V7h1z"/><path fill="#fff9c4" d="M8 8h3v1H9v2H8z"/></g></symbol>
+<symbol id="sunset" viewBox="0 0 22 22"><g shape-rendering="crispEdges"><path fill="#ff9957" d="M10 1h2v4h-2zm8 4h2v2h-1v1h-2V6h1zM2 5h2v1h1v2H3V7H2zm6 2h6v1h2v2h1v3H5v-3h1V8h2z"/><path fill="#ffcd62" d="M8 8h6v2h2v3H6v-3h2z"/><path fill="#ff7854" d="M1 13h20v2H1zm3 3h14v2H4zm4 3h6v2H8z"/></g></symbol>
+<symbol id="moon" viewBox="0 0 22 22"><g shape-rendering="crispEdges"><path fill="#ffdd77" d="M7 2h4v2H9v3H8v4h2v2h3v1h4v-1h2v2h-1v2h-2v2h-3v1H8v-1H6v-1H4v-2H3v-2H2V8h1V6h2V4h2z"/><path fill="#fff3bd" d="M15 1h1v2h2v1h-2v2h-1V4h-2V3h2zm3 6h2v2h-2zM7 5h1v2H7v2H6v4H5V8h1V6h1z"/></g></symbol>
+<symbol id="mail" viewBox="0 0 32 26"><g shape-rendering="crispEdges"><path fill="#122c43" d="M1 6h30v2h1v16h-2v2H2v-2H0V8h1z"/><path fill="#fef7df" d="M2 8h28v16H2z"/><path fill="#efb54e" d="M2 11h2v2h3v2h3v2h3v2h6v-2h3v-2h3v-2h3v-2h2v13H2z"/><path fill="#ffdc80" d="M2 22h3v-2h3v-2h3v-2h10v2h3v2h3v2h3v2H2z"/><path fill="#132e49" d="M2 9h3v2h3v2h3v2h3v2h4v-2h3v-2h3v-2h3V9h3v2h-2v2h-3v2h-3v2h3v2h3v2h2v2h-3v-2h-3v-2h-3v-2h-2v2h-6v-2h-2v2H8v2H5v2H2v-2h2v-2h3v-2h3v-2H7v-2H4v-2H2z"/><path fill="#fffdf6" d="M8 6h16v4H8z"/><path fill="#fa684b" d="M10 2h2V1h3v2h2V1h3v1h2v5h-2v2h-2v2h-1v1h-2v-1h-1V9h-2V7h-2z"/></g></symbol>
+</defs>
+</svg>
+<header class="topbar">
+  <div class="wrap bar-inner">
+    <a class="brand" href="#top"><img src="media/portrait.png" alt="" width="44" height="44">Traveler Companion</a>
+    <nav aria-label="주 메뉴" id="main-nav">
+      <a href="#postcards">여행 엽서</a>
+      <a href="#story">만든 이야기</a>
+      <a href="#faq">설치와 사용법</a>
+    </nav>
+    <a class="get" href="#install"><svg aria-hidden="true"><use href="#download"/></svg>다운로드</a>
+    <button type="button" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section id="home" class="hero" aria-labelledby="title" data-scene="0">
+    <picture class="scene is-current">
+      <source media="(max-width: 700px)" srcset="media/narrow-0.png">
+      <img src="media/road-0.png" alt="스코틀랜드 글렌피넌의 기차가 지나는 다리 아래로 초록 바람막이를 입고 달리는 여행자" fetchpriority="high">
+    </picture>
+    <picture class="scene" aria-hidden="true">
+      <source media="(max-width: 700px)" srcset="media/narrow-1.png">
+      <img src="media/road-1.png" alt="노을 진 런던 타워 브리지를 배경으로 자전거를 타는 여행자" fetchpriority="low">
+    </picture>
+    <picture class="scene" aria-hidden="true">
+      <source media="(max-width: 700px)" srcset="media/narrow-2.png">
+      <img src="media/road-2.png" alt="초승달과 별이 뜬 함안의 밤, 자전거 옆에 세운 빨간 텐트와 모닥불" fetchpriority="low">
+    </picture>
+    <div class="hero-content">
+      <h1 id="title"><span class="sparkles" aria-hidden="true"><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg></span>여행은 계속됩니다<span class="sparkles" aria-hidden="true"><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg></span></h1>
+      <p>우리가 각자의 일상을 보내는 동안에도<br>화면 한편에서 작은 여행자는 세상을 달립니다.</p>
+      <div class="hero-actions">
+        <a class="pixel-action" href="#install"><span><svg aria-hidden="true"><use href="#download"/></svg>무료 다운로드</span></a>
+        <button type="button" class="pixel-action" id="preview" aria-haspopup="dialog"><span><svg aria-hidden="true" viewBox="0 0 16 18"><path fill="currentColor" d="M1 0h3v2h3v2h3v2h3v2h2v2h-2v2h-3v2H7v2H4v2H1z"/></svg>30초 미리보기</span></button>
+      </div>
+    </div>
+    <div class="landscape-controls">
+      <div class="location" aria-live="polite" aria-atomic="true"><svg aria-hidden="true"><use href="#pin"/></svg><span id="location">아침 · 글렌피넌</span></div>
+      <div class="timepicker" role="group" aria-label="여행 풍경 선택">
+        <button type="button" aria-pressed="true" aria-label="아침, 글렌피넌" title="아침 · 글렌피넌"><svg aria-hidden="true"><use href="#sun"/></svg></button>
+        <button type="button" aria-pressed="false" aria-label="노을, 런던" title="노을 · 런던"><svg aria-hidden="true"><use href="#sunset"/></svg></button>
+        <button type="button" aria-pressed="false" aria-label="밤, 함안 야영" title="밤 · 함안 야영"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="mailbox section" id="postcards" aria-labelledby="mail-heading">
+    <div class="wrap">
+      <h2 id="mail-heading"><svg aria-hidden="true"><use href="#mail"/></svg>여행자가 보내온 엽서</h2>
+      <p class="lead">진쓰레블 여행 수첩에서 온 엽서예요. <span>한 장을 열어 그날의 여행기와 앨범도 만나보세요.</span></p>
+      <div class="mail-tools">
+        <label for="course">코스 선택</label>
+        <select id="course"><option value="chosen">추천 엽서</option></select>
+        <button type="button" id="favorites" aria-pressed="false"><span aria-hidden="true">♡</span> 마음에 담은 엽서 <span id="liked-count">0</span></button>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p class="caption" id="sample-size" role="status"></p>
+    </div>
+  </section>
+  <section class="story section" id="story" aria-labelledby="story-heading">
+    <div class="wrap story-inner">
+      <figure class="desk">
+        <button id="desk-preview" type="button" aria-haspopup="dialog" aria-label="Windows PC 여행 수첩 미리보기">
+          <img src="media/desk.webp" alt="" width="1448" height="1086" loading="lazy">
+          <svg class="monitor" viewBox="0 0 1448 1086" aria-hidden="true">
+            <defs><clipPath id="monitor-bounds"><path d="M545 248 L1163 219 Q1177 219 1175 235 L1161 634 Q1160 649 1147 648 L518 625 Q503 624 505 610 L532 263 Q532 249 545 248Z"/></clipPath></defs>
+            <image id="desk-view" clip-path="url(#monitor-bounds)" x="504" y="216" width="674" height="435" preserveAspectRatio="xMidYMid slice" href="media/screen-0.png"/>
+          </svg>
+          <span>PC 화면 보기 <span aria-hidden="true">›</span></span>
+        </button>
+      </figure>
+      <div>
+        <h2 id="story-heading">오늘은 어디쯤<br><span>달리고 있을까?</span></h2>
+        <p>저도 진우 님처럼 여행을 가면 그곳의 둘레를 한 바퀴 돌아보는 걸 좋아합니다. 자전거를 타고 세상의 아름다움을 있는 그대로 느끼고, 그 순간에 감사하는 마음이 참 닮았다고 느꼈어요.</p>
+        <p>일을 하다가 문득 ‘오늘은 어디쯤 달리고 있을까?’ 하고 화면 한편을 바라보면, 거기선 여전히 여행이 이어지고 있었으면 좋겠습니다. 발길 닿는 곳 어디든 자유롭게요.</p>
+        <p>그 마음으로 <strong>Traveler Companion</strong>을 만들었습니다. 진우 님이 달린 길을 따라가다 보면 엽서 한 장이 도착합니다. 반가운 풍경이 나오면 잠시 자전거를 세우고, 그날의 영상을 다시 만나 보세요.</p>
+        <p class="signature">진우 님을 기억하는 진쓰레블 구독자 드림</p>
+      </div>
+    </div>
+  </section>
+  <section class="section install" id="install" aria-labelledby="install-title">
+  <div class="wrap tickets">
+    <div class="invitation">
+      <img src="media/portrait.png" alt="" width="72" height="72">
+      <h2 id="install-title">함께 떠나볼까요?</h2>
+      <p>사용할 기기에 맞는 파일 하나만 받으세요. 앱은 회원가입 없이 무료로 이용할 수 있습니다.</p>
+      <p class="edition">Android <b>v1.51.0</b> · Windows v1.50.0<br>진쓰레블 여행 수첩 · 비공식 팬 프로젝트</p>
+      <details><summary>이번 버전에서 달라진 점</summary><p>휴대폰을 바꿔도 앨범에 직접 담은 사진을 가져갈 수 있어요. Android 앱에서 <b>설정</b>을 열고 <b>기록과 사진 백업</b>을 누르면 사진과 여행 기록이 ZIP 하나에 담깁니다.</p></details>
+    </div>
+    <div class="files">
+      <div class="parcel" id="get-windows">
+        <div><h3>Windows 설치판</h3>
+        <p>v1.50.0 · PC에서 처음 시작할 때</p></div>
+        <a class="fetch" href="https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.51.0/DesktopTraveler-1.50.0-Setup.msi" download="DesktopTraveler-1.50.0-Setup.msi" aria-label="Windows 설치판 다운로드"><svg aria-hidden="true"><use href="#download"/></svg>MSI 받기</a>
+        <div class="file-note"><span>197.7 MB</span><a href="#guide-windows">설치 방법</a></div>
+      </div>
+<div class="parcel" id="get-android">
+        <div><h3>Android 휴대폰</h3>
+        <p>v1.51.0 · Android 8.0 이상</p></div>
+        <a class="fetch" href="https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.51.0/DesktopTraveler-1.51.0-Android.apk" download="DesktopTraveler-1.51.0-Android.apk" aria-label="Android 앱 다운로드"><svg aria-hidden="true"><use href="#download"/></svg>APK 받기</a>
+        <div class="file-note"><span>230.1 MB</span><a href="#guide-android">설치 방법</a></div>
+        <a class="move-notice" href="#guide-move"><b>기존 앱을 지우지 마세요.</b> <span>기록과 사진 옮기는 법</span></a>
+      </div>
+<div class="parcel" id="get-portable">
+        <div><h3>Windows 무설치판</h3>
+        <p>v1.50.0 · 압축을 풀고 바로 실행</p></div>
+        <a class="fetch" href="https://github.com/Ming-gu-ri/traveler-companion/releases/download/v1.51.0/DesktopTraveler-1.50.0-Portable.zip" download="DesktopTraveler-1.50.0-Portable.zip" aria-label="Windows 무설치판 다운로드"><svg aria-hidden="true"><use href="#download"/></svg>ZIP 받기</a>
+        <div class="file-note"><span>197.9 MB</span><a href="#guide-windows">설치 방법</a></div>
+      </div>
+      <p class="warning">Android APK는 배포용 키로 서명했습니다. Windows 파일에는 게시자 서명이 없습니다. 기기에서 경고가 뜨면 출처와 파일을 확인하세요. 확신이 없으면 설치를 중단하세요.</p>
+      <details class="hashes"><summary>파일 확인하기 · SHA-256</summary>
+        <p>파일의 지문처럼 쓰이는 값입니다. 내려받은 파일을 아래에서 선택하면 이 기기에서만 값을 비교합니다. 파일은 전송하지 않습니다.</p>
+        <label class="check-button">파일 선택하기<input type="file" id="file-check" accept=".apk,.msi,.zip"></label>
+        <p id="file-status" role="status"></p>
+        <div class="hash"><b>DesktopTraveler-1.50.0-Setup.msi</b><code>5750c7db0848f465d7efc76ccd47705c4bc5695cf664e3350982cfbeea213cc5</code><button type="button" data-copy="windows">값 복사</button></div><div class="hash"><b>DesktopTraveler-1.51.0-Android.apk</b><code>90ef2046e47fbf00eda932c76ae27401f9a8011dba8b78c16299dfd1393b37ff</code><button type="button" data-copy="android">값 복사</button></div><div class="hash"><b>DesktopTraveler-1.50.0-Portable.zip</b><code>a4a58a2a68557c21c18deb29762b3fbbd674e2060481499d1901f42640055ccb</code><button type="button" data-copy="portable">값 복사</button></div>
+        <a class="checks-link" href="SHA256SUMS.txt" download>전체 확인값 저장하기</a>
+      </details>
+    </div>
+  </div>
+</section>
+  <section class="questions section" id="faq" aria-labelledby="faq-heading">
+    <div class="wrap faq-inner">
+      <h2 id="faq-heading">설치와 사용 안내</h2>
+      <details id="guide-windows"><summary>Windows PC에서 시작하려면?</summary>
+        <p><b>설치판</b>은 내려받은 MSI를 열고 안내에 따라 설치하세요. 시작 메뉴에서 <b>Desktop Traveler</b>를 찾아 실행하면 됩니다. .NET Framework 4 이상이 필요합니다.</p>
+        <p><b>무설치판</b>은 ZIP 파일을 우클릭하고 <b>모두 압축 풀기</b>를 선택한 뒤 폴더 안의 <b>DesktopTraveler.exe</b>를 열어 주세요. 설치판과 둘 중 하나만 쓰면 됩니다.</p>
+        <p>수첩 위 <b>사용법</b>을 누르거나 <b>F1</b>을 눌러 보세요. 처음에 그림 안내가 나오면 <b>기능 찾기</b>를 누르세요. 수첩이 닫혔다면 오른쪽 아래 여행자 위에서 마우스 오른쪽 버튼을 눌러 다시 열 수 있어요. 수첩을 닫아도 여행은 이어져요. 완전히 끌 때는 수첩 아래의 <b>앱 종료</b>를 누르세요.</p>
+      </details>
+      <details id="guide-move"><summary>이전 Android 앱의 기록과 사진은 어떻게 옮기나요?</summary>
+        <p><b>새 앱에서 사진을 확인할 때까지 기존 앱을 지우지 마세요.</b> Android 1.51.0부터 앱 ID와 서명이 바뀌어 이전 앱과 따로 설치됩니다. 처음 설치하신다면 바로 시작하셔도 돼요.</p>
+        <p><b>1. 이전 앱에서 백업하기</b><br>설정에 <b>안드로이드 기록 백업</b>만 보인다면 JSON에 사진이 담기지 않아요. 사진까지 옮기려면 기존에 받으신 경로로 같은 종류의 이전용 1.50.1을 요청해 기존 앱에 업데이트하세요. 업데이트가 안 되면 기존 앱을 그대로 두세요.</p>
+        <p><b>2. 사진을 담은 ZIP 저장하기</b><br>이전용 앱의 <b>설정</b>에서 <b>기록과 사진 백업</b>을 누르세요. 다운로드 폴더에 저장하고 완료 안내에 표시된 사진 수를 확인하세요. ZIP은 암호화되지 않으니 개인 공간에 보관하세요.</p>
+        <p><b>3. 새 앱에서 확인하기</b><br>새 앱에 이미 기록이 있다면 먼저 다른 이름으로 백업하세요. <b>설정</b>에서 <b>백업 불러오기</b>를 누르고 ZIP을 풀지 않은 채 선택하세요. 일수와 사진 수를 확인하고 <b>기록과 사진 교체</b>를 누르세요. 앱을 다시 열어 여행기와 앨범의 <b>내 장면</b>을 확인해 주세요.</p>
+      </details>
+      <details id="guide-android"><summary>안드로이드 휴대폰에서 시작하려면?</summary>
+        <p>이미 여행 중이신가요? <a href="#guide-move">기록과 사진 옮기는 법</a>을 먼저 읽어 주세요.</p>
+        <p>Android 8.0 이상과 최신 Android System WebView가 필요합니다. 이 페이지에서 <b>APK 받기</b>를 누르고, 휴대폰 <b>내 파일</b>의 다운로드 폴더에서 APK를 여세요.</p>
+        <p>앱 스토어 밖에서 직접 설치하는 파일입니다. 설치 출처를 신뢰하는지 묻는 화면이 나올 수 있습니다. 기기의 안내를 확인하고 설치하세요. 설치 후 필요 없는 설치 권한은 꺼 주세요.</p>
+        <p><b>진쓰레블 여행 수첩</b>을 열고 <b>여행 시작</b>에서 <b>지금 출발하기</b>를 누르세요. 화면 위 <b>사용법</b>에서 필요한 기능을 찾아보세요. 안내문은 <b>글자 크게</b>로, 앱 전체는 <b>큰 글씨</b>로 키울 수 있어요.</p>
+        <p>iPhone과 Mac에서는 홈페이지의 엽서와 여행기를 읽을 수 있습니다. 전용 앱은 Windows와 Android에서 사용할 수 있어요.</p>
+      </details>
+      <details><summary>앱을 보면서 사용법을 따라 해 볼 수 있나요?</summary>
+        <p><a href="guide.html" target="_blank" rel="noopener noreferrer"><b>PC·휴대폰 사용설명서 열기 ↗</b></a></p>
+        <p>기기를 고르고 ‘배속’, ‘시각 담기’, ‘알림’처럼 입력해 보세요. 인쇄하기를 누르면 검색한 항목이 모두 펼쳐져요.</p>
+        <p>엽서의 초록색 끝인사를 누르면 원본 영상에서 그 장면을 볼 수 있어요. 끝인사를 확인한 편은 엽서와 여행기에서 ‘끝.’까지 읽을 수 있어요.</p>
+      </details>
+      <details><summary>어떤 길을 함께 달릴 수 있나요?</summary>
+        <p>유럽과 모로코, 북미, 중미, 남미를 여행할 수 있어요. 한국에서는 백두대간, 수원에서 부산까지, 춘천, 제주를 골라 보세요. 백두대간은 수원에서 지리산 천왕봉까지 33일의 기록을 따라갑니다.</p>
+        <p>길 위에서 쉬거나 야영해도 다시 출발할 수 있어요. 사진과 풍경은 앨범에, 하루하루 이어지는 이야기는 여행기에 남습니다.</p>
+      </details>
+      <details><summary>PC에서 가던 길을 휴대폰으로 이어 가려면?</summary>
+        <p>두 기기를 같은 공유기에 연결하세요. PC는 유선도 됩니다. PC 수첩에서 <b>휴대폰 연동</b>을 누르고 휴대폰의 <b>PC 연동</b>에서 QR을 찍거나 숫자 10자리를 입력하세요.</p>
+        <p>양쪽에 표시된 확인 번호 6자리가 같은지 확인한 뒤 PC에서 기록을 비교하세요. 이어 갈 기록을 선택해 두 기기를 맞춘 다음 한 기기에서 출발하세요. 직접 담은 장면의 시각은 연동되지만 사진은 전송되지 않아요.</p>
+      </details>
+      <details><summary>기록은 어디에 저장되나요?</summary>
+        <p>회원가입이나 결제, 광고가 없습니다. 여행 기록은 기기에 저장됩니다. 앱에서 라이딩과 엽서, 여행기는 인터넷 없이도 볼 수 있어요. 기기 연동은 같은 네트워크에서 이루어지며 원본 영상을 열면 YouTube에 연결됩니다.</p>
+        <p>Android의 카메라는 연동용 QR을 찍을 때, 알림은 엽서 도착을 알려 줄 때 사용합니다. 사용하지 않아도 여행할 수 있습니다.</p>
+      </details>
+      <details><summary>업데이트하거나 삭제하려면?</summary>
+        <p>먼저 기록을 백업하세요. Windows에서는 앱을 종료하고 <code>%LOCALAPPDATA%\DesktopTraveler</code> 폴더를 따로 복사해 두세요. 새 MSI로 업데이트하거나 무설치판의 실행파일을 바꿔 주세요.</p>
+        <p>Windows 설정의 <b>설치된 앱</b>에서 Desktop Traveler를 제거할 수 있습니다. 무설치판은 압축을 푼 폴더를 지우면 됩니다. 위 기록 폴더는 별도로 남을 수 있습니다.</p>
+        <p>Android 앱을 삭제하면 기기에 있는 기록과 사진 사본도 지워집니다. 먼저 <b>설정</b>에서 <b>기록과 사진 백업</b>을 누르고 ZIP을 보관하세요. 구버전을 사용 중이면 <a href="#guide-move">기록과 사진 옮기는 법</a>을 확인하세요.</p>
+      </details>
+      <details><summary>엽서와 여행기는 어떻게 만들었나요?</summary>
+        <p>진쓰레블님의 영상을 보고 한 구독자가 만든 비공식 여행 수첩입니다. 앱 속 엽서는 영상에서 본 장면을 팬의 시선으로 다시 쓴 글이고, 여행기는 내가 달린 길과 날씨까지 더한 창작 이야기입니다. 일부 구간과 거리는 앱에 맞춰 조정했습니다.</p>
+        <p>엽서 310편 중 284편은 화면 자막과 공개 스크립트에서 확인한 인사를 담았어요. 이 중 91편의 마지막 ‘끝.’은 수첩에서 덧붙였습니다. 인사가 분명하지 않은 26편은 본문으로 마칩니다. 한 영상에 여러 날이 있는 경우 그중 하루의 인사를 골랐어요. 자동 자막의 오류나 몇 초의 시각 차이가 있을 수 있습니다.</p>
+        <p><a href="https://www.youtube.com/@JinsTravel" target="_blank" rel="noopener noreferrer">진쓰레블 원본 영상 보러 가기</a></p>
+      </details>
+      <details id="report"><summary>오류 제보 양식 복사하기</summary>
+        <p>양식을 복사해 문제가 생긴 상황을 적어 두세요. 이 페이지에서 내용이 전송되지는 않습니다. 연동 코드나 개인정보는 적지 마세요.</p>
+        <textarea id="issue" readonly rows="7" aria-label="오류 제보 양식">Traveler Companion 오류 제보
+사용 기기, 운영체제와 앱 버전
+여행 코스와 DAY
+문제가 생긴 화면
+문제 직전에 누른 버튼
+기대했던 동작
+실제로 일어난 일</textarea>
+        <button class="copy-issue" type="button" data-copy="issue">양식 복사</button>
+        <p role="status" id="copy-status"></p>
+      </details>
+      <a class="pixel-action" href="#install"><span><svg aria-hidden="true"><use href="#download"/></svg>무료 다운로드</span></a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><a href="#top" class="brand" aria-label="Traveler Companion 맨 위로"><img src="media/portrait.png" alt="" width="38" height="38">Traveler Companion</a>
+  <p>진우 님을 기억하는 모든 분께</p></div>
+</footer>
+<dialog id="reader" aria-labelledby="reader-title">
+  <div class="dialog-bar">
+    <h2 id="reader-title"><img src="media/portrait.png" alt="" width="36" height="36">진쓰레블<span>여행 수첩</span></h2>
+    <button type="button" id="enlarge" aria-pressed="false">큰 글씨</button>
+    <button type="button" aria-label="엽서함으로 돌아가기" class="close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div class="letter-nav">
+    <button type="button" id="prev-mail" aria-label="이전 엽서">‹</button>
+    <span id="selected-place" aria-live="polite"></span>
+    <button type="button" id="next-mail" aria-label="다음 엽서">›</button>
+    <button type="button" id="like" aria-label="마음에 담기" aria-pressed="false">♡</button>
+  </div>
+  <div class="reader-scroll" tabindex="0">
+    <div id="sheet"></div>
+    <p id="save-status" role="status"></p>
+  </div>
+  <div class="readtypes" role="group" aria-label="여행 수첩 메뉴">
+    <button type="button" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM2 5l10 8L22 5M2 19l7-8m6 0 7 8"/></svg>엽서</button>
+    <button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q6 3 2 5v15q4-2 10 0 6-2 10 0V5q-4-2-10 1v14M5 9h4m6 0h4M5 13h4m6 0h4"/></svg>여행기</button>
+    <button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 17l5-5 4 4 4-6 5 7"/><circle cx="8" cy="8" r="1.35"/></svg>앨범</button>
+    <button type="button" id="save"><svg aria-hidden="true"><use href="#download"/></svg>엽서 저장</button>
+  </div>
+</dialog>
+<dialog id="lightbox" aria-labelledby="photo-title">
+  <div class="dialog-bar"><h2 id="photo-title"></h2>
+    <button type="button" aria-label="사진 닫기" class="close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <img id="full-photo" alt="">
+  <div id="photo-link"></div>
+</dialog>
+<dialog id="tour" aria-labelledby="tour-title">
+  <div class="dialog-bar"><h2 id="tour-title">여행 수첩 미리보기</h2>
+  <button type="button" aria-label="미리보기 닫기" class="close"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+  <div class="tour-devices" role="group" aria-label="미리볼 기기">
+    <button type="button" data-device="pc" aria-pressed="true">Windows PC</button>
+    <button type="button" data-device="phone" aria-pressed="false">Android</button>
+  </div>
+  <div class="tour-content">
+    <figure><button id="tour-zoom" type="button" aria-label="미리보기 화면 확대" aria-haspopup="dialog"><img src="media/pc-ride.png" alt="" id="tour-view" loading="lazy"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="7"/><path d="M10 6v8M6 10h8m1 1 7 7"/></svg>확대</span></button></figure>
+    <div class="tour-copy">
+      <p id="tour-context"></p><h3 id="tour-heading"></h3><p id="tour-note"></p><button type="button" id="tour-letter" hidden>레온 엽서 열기 →</button>
+      <div id="tour-points" role="group" aria-label="장면 고르기"></div>
+      <button id="play-tour" type="button">잠시 멈추기</button>
+      <a href="#install" id="tour-install">다운로드</a>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
